@@ -1,5 +1,9 @@
 # Sony A7R3A (ILCE-7RM3A) 电子快门声音研究
 
+**English summary** — Original research on the Sony A7R3A (ILCE-7RM3A) electronic shutter sound mechanism: how the silent shutter suppresses certain sound IDs, the CXD90045 "Astra" / BIONZ X sound paths, the analysis tooling, and a documented brick-and-recovery postmortem. This repository contains methodology, analysis scripts and safety notes only — no Sony firmware. Firmware modification is high-risk; prefer RAM-only experiments. License: non-commercial research only (no commercial use, resale or paid redistribution).
+
+**中文摘要** — 本项目研究 Sony A7R3A（ILCE-7RM3A）电子（静音）快门的声音机制：静音快门为何抑制部分音效、CXD90045 “Astra” / BIONZ X 的发声路径、分析工具，以及一次变砖与恢复的复盘。仓库只包含方法论、分析脚本与安全笔记，不含 Sony 固件。固件修改风险很高，优先做纯 RAM 实验。许可：仅限非商业研究；未经书面许可，禁止商用、倒卖、转售、付费再分发。
+
 > **版权与许可**：原创内容版权 © 2026 3D6P-awa（A7R3A Research Contributors），采用《A7R3A 研究非商业许可 v1.0》（见 [LICENSE](LICENSE)）：仅限个人学习、非商业研究与非营利教学；**未经书面许可禁止商用、倒卖、转售、付费再分发、付费墙/会员分发及打包销售**（商业授权请联系 GitHub @3D6P-awa）。上游项目各自遵循其许可证。
 
 > ⚠️ **高风险警告**：本项目涉及相机固件修改。**错误的闪存写入会导致相机变砖（无法开机），需专业维修。**
