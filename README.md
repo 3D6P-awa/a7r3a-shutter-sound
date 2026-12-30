@@ -1,4 +1,6 @@
-﻿# Sony A7R3A (ILCE-7RM3A) — Electronic Shutter Sound Research
+# Sony A7R3A (ILCE-7RM3A) — Electronic Shutter Sound Research
+
+> **Copyright & license**: © 2026 3D6P-awa (A7R3A Research Contributors). Original content is under the **A7R3A Research Non-Commercial License v1.0** (see [LICENSE](LICENSE)): non-commercial use only; **commercial use, resale, paid redistribution and paywalled/bundled sales are prohibited without prior written permission** (contact @3D6P-awa on GitHub). Third-party/upstream projects keep their own licenses.
 
 > ⚠️ **High-risk warning**: This project involves camera firmware modification.
 > **A wrong flash write will brick the camera (fail to boot) and require professional repair.**
@@ -43,4 +45,4 @@ Before any flash write, you must follow `docs/A7R3A固化刷机操作守则v1.1.
 - bionz-x-research / ZVE10-Astra — CXD90045 platform research (see their repositories)
 
 ## License
-Original content is MIT licensed (see LICENSE). Upstream projects keep their own licenses.
+Original content is under the **A7R3A Research Non-Commercial License v1.0** (see [LICENSE](LICENSE)) — free for personal study and non-commercial research only. **Commercial use, resale, paid redistribution, paywalled/members-only distribution and bundled sales are prohibited without prior written permission** (contact @3D6P-awa on GitHub). Copyright © 2026 3D6P-awa (A7R3A Research Contributors). All rights reserved. Third-party/upstream projects keep their own licenses.
